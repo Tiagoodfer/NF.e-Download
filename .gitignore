@@ -10,5 +10,12 @@ node_modules/
 # Downloads
 /downloads/
 
+# Captured payloads
+/payloads/
+
+# Frontend
+web/node_modules/
+web/dist/
+
 # Env
 .env
