@@ -4,7 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "download": "tsx src/download-nfse.ts"
+    "download": "tsx src/download-nfse.ts",
+    "capture": "tsx src/capture-payload.ts",
+    "sim:dev": "cd web && npm run dev",
+    "sim:build": "cd web && npm run build",
+    "sim:install": "cd web && npm install"
   },
   "keywords": [],
   "author": "",
